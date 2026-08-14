@@ -61,13 +61,16 @@ I'm an undergraduate Software Engineering student at **BCI Campus** with an inte
 - Software Engineering Practices
 
 ---
+---
 
-## 📊 GitHub Statistics
+## 📚 Currently Learning
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dananjanadewmini801-alt&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dananjanadewmini801-alt&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
-</p>
+- Software Architecture & Design
+- Full-Stack Development
+- Mobile Application Development
+- REST API Development
+- Database Management
+- Software Engineering Practices
 
 ---
 
